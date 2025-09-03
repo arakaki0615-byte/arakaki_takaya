@@ -1,0 +1,908 @@
+@charset "UTF-8";
+/* ==========================
+common
+============================= */
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: "Zen Old Mincho";
+    font-style: normal;
+    color: #333333;
+    background-color: #fff;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ==========================
+header
+============================= */
+
+.article__header {
+    margin-top: 90px;
+    background: #F9F7F0;
+}
+
+.header {
+    padding: 20px 5.1%;
+    background-color: #F9F7F0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+.header__topicPc {
+    display: none;
+}
+
+.header__topicsp {
+    width: 170px;
+    height: 50px;
+}
+
+
+/* .navの初期表示 */
+.nav {
+    background: rgba(255, 255, 255, 0.90);
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 100;
+    transform: translateX(-100%);
+    transition: transform 0.4s;
+}
+
+.nav__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px 0
+}
+
+.rogo_navSp {
+    width: 180px;
+    height: 55px;
+}
+
+.nav__list {
+    margin: 120px 20px;
+}
+
+.nav__item {
+    color: #392D14;
+    font-size: 1.6rem;
+    margin-top: 35px;
+}
+
+.nav__item img {
+    display: inline-block;
+    vertical-align: 5px;
+    margin-right: 8px;
+}
+
+/* header__btn */
+.header__btn {
+    display: block;
+    position: absolute;
+    top: 25px;
+    right: 5.1%;
+}
+
+.mainTopics {
+    text-align: center;
+    padding: 60px 5.1%;
+}
+
+.mainTopics__name {
+    color: #48A605;
+    text-align: center;
+    font-size: 2.4rem;
+    font-weight: 700;
+}
+
+.mainTopics__txt {
+    font-size: 1.8rem;
+    padding: 10px 15px 0;
+    text-align: left;
+}
+
+.nav.active {
+    transform: translateX(0);
+}
+
+.nav__btn {
+    cursor: pointer;
+}
+
+.btn01 {
+    margin-top: 30px;
+    width: 258px;
+    height: 58px;
+}
+
+.mainImag_pc {
+    display: none;
+}
+
+.mainImag_sp {
+    width: 100%;
+}
+
+.color__gleen {
+    color: #48A605;
+}
+
+.color__black {
+    color: #333333;
+}
+
+.color__orange {
+    color: #F2B705;
+}
+
+/* ==========================
+header pc
+============================= */
+@media screen and (min-width:1080px) {
+    .article__header {
+    margin-top:0;
+}
+    .header {
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        padding: 0;
+        align-items: center;
+        z-index: 10;
+        position: relative;
+    }
+
+    .mainImag_pc {
+        z-index: 1;
+        width: 1015px;
+        height: 730px;
+    }
+
+    .header__box {
+        display: flex;
+    }
+
+    .header__topicPc {
+        display: block;
+        margin: 15px 0 0 80px;
+        width: 193px;
+        height: 55px;
+    }
+
+    .header__topicsp {
+        display: none;
+    }
+
+    .nav {
+        background: transparent;
+        width: 790px;
+        height: auto;
+        padding: 0;
+        position: static;
+        transform: translate(0);
+    }
+
+    .nav__header {
+        display: none;
+    }
+
+    .header__btnbox {
+        display: none;
+    }
+
+    .nav__list {
+        display: flex;
+        margin: 30px 80px 30px 0;
+        gap: 35px;
+    }
+
+    .nav__item img {
+        display: none;
+    }
+
+    .mainTopics {
+        max-width: 1440px;
+        height: 725px;
+        padding: 0;
+    }
+
+    .mainImag_pc {
+        display: block;
+        position: absolute;
+        right: 0;
+    }
+
+    .mainImag_sp {
+        display: none;
+    }
+
+    .mainTopics {
+        text-align: left;
+    }
+
+    .mainTopics__name {
+        max-width: 612px;
+        font-size: 4.8rem;
+        font-weight: 700;
+        line-height: 1.8;
+        text-align: left;
+        position: absolute;
+        top: 180px;
+        left: 80px;
+        margin: 0;
+        z-index: 10;
+    }
+
+    .back_coler {
+        background-color: #FFF;
+    }
+
+    .mainTopics__txt {
+        max-width: 300px;
+        position: absolute;
+        top: 450px;
+        left: 80px;
+        padding: 0;
+        background-color: #F9F7F0;
+        z-index: 10;
+    }
+
+    .header__btn {
+        display: none;
+    }
+
+    .btn01 {
+        position: absolute;
+        top: 680px;
+        left: 80px;
+        margin: 0;
+        z-index: 10;
+    }
+}
+
+/* 769px pc */
+
+/* ==========================
+reason
+============================= */
+.section--reason {
+    margin: 60px 5.1%;
+}
+
+.reason__list {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.reason__itemL_sp {
+    max-width: 15px;
+    height: 26px;
+}
+
+.reason__itemR_sp {
+    max-width: 15px;
+    height: 26px;
+}
+
+.reason__itemL_pc,
+.reason__itemR_pc {
+    display: none;
+}
+
+.reason {
+    margin-top: 60px;
+    display: grid;
+    gap: 30px;
+}
+
+
+.reason__name {
+    margin-top: 15px;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.reason__item-ttl {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.reason__txt {
+    margin-top: 20px;
+    font-size: 1.6rem;
+}
+
+/* ==========================
+reason pc
+============================= */
+@media screen and (min-width:769px) {
+    .section--reason {
+        margin: 60px 0;
+    }
+
+    .reason__item-ttl {
+        font-size: 3.6rem;
+        font-weight: 700;
+    }
+
+    .reason__itemL_pc {
+        display: block;
+        margin-right: 5px;
+    }
+
+    .reason__itemR_pc {
+        display: block;
+        margin-left: 5px;
+    }
+
+    .reason__itemL_sp img,
+    .reason__itemR_sp img {
+        display: none;
+    }
+
+    .reason__item {
+        display: flex;
+        justify-content: center;
+    }
+
+    .reason__imgSp img {
+        max-width: 280px;
+        height: 200px;
+    }
+
+    .reason__content {
+        max-width: 702px;
+        height: 200px;
+        margin-left: 50px;
+    }
+
+    .reason__name {
+        margin: 0;
+        font-size: 2.4rem;
+        font-weight: 700;
+    }
+
+    .reason__txt {
+        margin-top: 30px;
+    }
+
+}
+
+/* 769px pc */
+
+/*=====================
+ trial
+ ======================= */
+.section--trial {
+    background-image: url(../images/trial_bc_sp.jpg);
+    background-size: cover;
+    padding: 60px 0;
+}
+
+.trial__topic01 {
+    color: #FFF;
+    font-size: 1.6rem;
+    position: relative;
+    max-width: 275px;
+    margin: 0 auto;
+    border-bottom: solid;
+}
+
+h4.trial__topic01::before {
+    position: absolute;
+    top: -23px;
+    right: 192px;
+    content: url(../images/trial_item01.png);
+    display: block;
+}
+
+.trial__topic02 {
+    color: #FFF;
+    font-size: 2.4rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.trial__subtxt {
+    color: #FFF;
+    font-size: 1.6rem;
+    text-align: center;
+}
+
+.trial {
+    margin: 60px 0;
+    padding: 20px;
+    text-align: center;
+    display: grid;
+    gap: 20px;
+}
+
+.trialsubbox {
+    background-color: #fff;
+    padding: 10px;
+}
+
+.trial__img {
+    width: 100%;
+}
+
+.trial__mainTxt {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.trial__item03 {
+    max-width: 13px;
+    height: 13px;
+    margin-top: 14px;
+}
+
+.trial__conpany {
+    font-size: 2.4rem;
+    font-weight: 700;
+}
+
+.trial__txt {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+
+.trial__many {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.trial__nema {
+    text-align: right;
+    font-size: 1.4rem;
+    margin-top: 17px;
+    text-align: center;
+}
+
+.btn02 {
+    text-align: center;
+}
+
+.btn02 img {
+    margin: 30px auto 0;
+    width: 350px;
+    height: 70px;
+}
+
+.marker {
+    background: linear-gradient(transparent 30%, #fbff0088 30%);
+}
+
+/* ==========================
+trial pc
+============================= */
+@media screen and (min-width:769px) {
+    .section--trial {
+        background-image: url(../images/trial_bc_pc.jpg);
+        text-align: center;
+    }
+
+    .trial__topic01 {
+        text-align: center;
+        color: #FFF;
+        font-size: 2.4rem;
+        font-weight: 700;
+        max-width: 410px;
+    }
+
+    h4.trial__topic01::before {
+        position: absolute;
+        top: -19px;
+        right: 312px;
+        content: url(../images/trial_item01.png);
+        display: block;
+    }
+
+    .trial__topic02 {
+        color: #FFF;
+        font-size: 3.6rem;
+        font-weight: 700;
+    }
+
+    .trial__box {
+        display: flex;
+        gap: 40px;
+        justify-content: center;
+    }
+
+    .trial {
+        display: inline-flex;
+        align-items: flex-start;
+        gap: 40px;
+    }
+
+    .trial:last-of-type {
+        margin: 60px auto 0;
+    }
+
+    .trial__mainTxt {
+        margin: 15px auto 0;
+    }
+
+    .trial__txt {
+        margin: 10px auto 0;
+        font-size: 2.4rem;
+    }
+
+    .trial__many {
+        margin: 5px auto 0;
+        font-size: 3.6rem;
+    }
+
+    .trial__nema {
+        margin: 10px auto;
+    }
+
+    .btn02 img {
+        margin: 70px auto 0;
+    }
+}
+
+/* 769px pc */
+
+/*=====================
+ quality
+ ======================= */
+.section--quality {
+    background-image: url(../images/quality_sp.png);
+    background-size: cover;
+    background-position: center;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.quality__topic {
+    font-size: 2.4rem;
+}
+
+.quality__txt {
+    max-width: 350px;
+    font-size: 1.6rem;
+    margin: 60px auto 0;
+}
+
+.markerOrange {
+    background: linear-gradient(transparent 20%, #FFB963 20%);
+}
+
+/* ==========================
+quality pc
+============================= */
+@media screen and (min-width:769px) {
+    .section--quality {
+        background-image: url(../images/quality_pc.png);
+    }
+
+    .quality__topic {
+        text-align: center;
+        font-size: 3.6rem;
+        font-weight: 700;
+    }
+
+    .quality__txt {
+        color: #333;
+        text-align: center;
+        font-size: 1.8rem;
+        max-width: 733px;
+    }
+}
+
+/* 769px pc */
+
+/*=====================
+ farmer
+ ======================= */
+.section--farmer {
+    background-color: #F9F7F0;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.farmer__topic {
+    font-size: 2rem;
+    font-weight: 700;
+    border-bottom: solid;
+}
+
+.farmer__topicSub {
+    margin-top: 7px;
+    font-size: 1.4rem;
+}
+
+.farmer {
+    display: grid;
+    gap: 30px;
+    margin-top: 60px;
+    padding: 0 20px;
+}
+
+.farmer__item {
+    background-color: #fff;
+}
+
+.farmer__item:last-of-type {
+    margin-top: 0;
+}
+
+.farmer__content {
+    padding: 0 15px 15px;
+    text-align: left;
+}
+
+.farmer__mainTxt {
+    background-color: #F9F7F0;
+    border: solid 1px #333333;
+    border-radius: 5px;
+    font-size: 1.6rem;
+    margin-top: 17px;
+    text-align: center;
+}
+
+.farmer__txt {
+    font-size: 1.6rem;
+    margin-top: 15px;
+}
+
+.farmer__name {
+    font-size: 1.8rem;
+    margin-top: 5px;
+    text-align: end;
+}
+
+/* ==========================
+farmer pc
+============================= */
+@media screen and (min-width:885px) {
+    .section--farmer {
+        padding: 60px 0;
+    }
+
+    .farmer__topic {
+        margin: 0 auto;
+        font-size: 3.6rem;
+        max-width: 560px;
+    }
+
+    .farmer__topicSub {
+        font-size: 1.8rem;
+    }
+
+    .farmerBox {
+        display: flex;
+        justify-content: center;
+        gap: 160px;
+    }
+
+    .farmer {
+        display: flex;
+        gap: 160px;
+    }
+
+    .farmer__item {
+        max-width: 500px;
+    }
+
+    .farmer__img img {
+        height: auto;
+    }
+
+    .farmer__mainTxt {
+        margin: 30px auto 0;
+        max-width: 440px;
+        color: #333;
+        font-size: 2.4rem;
+    }
+
+    .farmer__txt {
+        margin: 30px auto 0;
+        max-width: 440px;
+        color: #333;
+        font-size: 1.8rem;
+
+    }
+
+    .farmer__name {
+        margin: 50px 30px 0 0;
+        font-size: 1.8rem;
+    }
+}
+
+/* 769px pc */
+
+/*=====================
+question
+ ======================= */
+.section--question {
+    margin: 60px 20px;
+}
+
+.question__topic {
+    font-size: 2.4rem;
+    text-align: center;
+}
+
+.question__box {
+    text-align: center;
+}
+
+.question__boxitem {
+    padding: 10px 13px;
+}
+
+.question__txtbox01 {
+    display: flex;
+    max-width: 700px;
+    border-top: solid;
+    border-bottom: solid;
+    padding: 10px 0;
+}
+
+.question__list {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-right: 25px;
+}
+
+.question__mainTxt {
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: left;
+}
+
+.question__txtbox02 {
+    display: flex;
+    padding: 10px 0;
+}
+
+.question__answer {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-right: 25px;
+}
+
+.question__txt {
+    font-size: 1.6rem;
+    text-align: left;
+}
+
+.brPc {
+    display: none;
+}
+
+/* ==========================
+question pc
+============================= */
+@media screen and (min-width:769px) {
+    .question__topic {
+        font-size: 3.6rem;
+        font-weight: 700;
+        margin-bottom: 60px;
+    }
+
+    .question__box {
+        width: 700px;
+        margin: 0 auto;
+    }
+
+    .question__txtbox01 {
+        padding: 20px 0;
+    }
+
+    .question__list {
+        margin: 0 50px 0 55px;
+    }
+
+    .question__mainTxt {
+        margin: 0;
+    }
+
+    .question__txtbox02 {
+        padding: 20px 0;
+    }
+
+    .question__answer {
+        margin: 0 50px 0 55px;
+    }
+
+    .question__txt {
+        max-width: 580px;
+        text-align: left;
+    }
+
+    .brSp {
+        display: none;
+    }
+
+    .brPc {
+        display: block;
+    }
+}
+
+/* 769px pc */
+
+/*=====================
+footer
+ ======================= */
+.footer {
+    display: flex;
+    height: 47px;
+    padding: 12px 81px 12px 73px;
+    align-items: center;
+    background-color: #F9F7F0;
+}
+
+.nav__footer {
+    display: none;
+}
+
+.rogo__footer {
+    display: none;
+}
+
+.copy {
+    margin: 0 auto;
+}
+
+
+
+/* ==========================
+footer pc
+============================= */
+@media screen and (min-width:1080px) {
+    .footer {
+        height: 103px;
+        display: block;
+    }
+
+    .footer__box {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .rogo__footer {
+        display: block;
+        width: 193px;
+        height: 55px;
+    }
+
+    .nav__footer {
+        display: flex;
+        gap: 35px;
+    }
+
+    .nav__item {
+        margin: 0;
+    }
+
+    .copy {
+        text-align: right;
+    }
+}
+
+/* 769px pc */
